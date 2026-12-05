@@ -10,5 +10,5 @@
 ## Реализация алгоритма
 Касаемо самого алгоритма метода Гаусса предусмотрены две функции:
 
--прямой ход: `build_forward_process`
--обратный ход: `build_backward_process`
+- прямой ход: `build_forward_process`
+- обратный ход: `build_backward_process`
